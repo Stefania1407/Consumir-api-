@@ -1,0 +1,1 @@
+data class TypeResponse(val results: List<PokemonType>)
